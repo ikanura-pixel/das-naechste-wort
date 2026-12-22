@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Das nächste Wort</title>
+<meta name="claude:search" content="Das nächste Wort ist ein deutschsprachiges Point-and-Click-Adventure im Comic-Schrottwelt-Stil. Man steuert die Erfinderin Fenna, repariert eine Sprachmaschine und lernt dabei spielerisch, wie große Sprachmodelle (LLMs, KI) funktionieren: Tokens, Embeddings, Training, Temperatur, Attention, Halluzination, Kontext. Mit Inventar, Dialogen, Rätseln, Musik, Speicherständen und einem Notizbuch mit Quellen.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500;700&family=Ranchers&display=swap">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<div id="wrap">
+<div id="stage">
+  <div id="world">
+    <img id="bg" alt="">
+    <svg id="mid" viewBox="0 0 1280 720"><g id="dyn"></g><g id="actors"></g><g id="over"></g></svg>
+    <div id="fx"></div>
+    <div id="spots"></div>
+    <div id="vig"></div>
+  </div>
+  <div id="label" aria-hidden="true"></div>
+  <div id="bar">
+    <div id="inv" role="toolbar" aria-label="Inventar"></div>
+    <div id="hud"></div>
+  </div>
+  <div id="toast" role="status"></div>
+  <div id="dlg" aria-live="polite"></div>
+  <div id="mini"></div>
+  <div id="overlay"></div>
+  <div id="fade"></div>
+</div>
+</div>
+<div id="rotate">Bitte das Gerät quer halten. Schrott braucht Breite.</div>
+<script src="js/audio.js"></script>
+<script src="js/art.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/minigames.js"></script>
+<script src="js/story.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
